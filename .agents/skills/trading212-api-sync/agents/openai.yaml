@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Trading 212 API Sync"
+  short_description: "Audit code against Trading 212 live schema"
+  default_prompt: "Use $trading212-api-sync to verify and update this repository against the current Trading 212 public API."
